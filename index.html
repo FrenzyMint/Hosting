@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incoming Message</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: monospace;
+            padding: 20px;
+            white-space: pre-line; /* Preserves the line breaks exactly as written below */
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+makasih udah klik linknya!
+
+<span id="countdown">5</span>
+
+
+
+<script>
+    // Replace this URL with your actual GitHub repository link
+    const targetUrl = "https://youtube.com/shorts/B5SL9yrMPn8?si=Lbd8fJncVIvaWVrU";
+    let timeLeft = 5;
+
+    const countdownElement = document.getElementById("countdown");
+
+    const countdownTimer = setInterval(() => {
+        timeLeft--;
+        countdownElement.textContent = timeLeft;
+
+        if (timeLeft <= 0) {
+            clearInterval(countdownTimer);
+            window.location.replace(targetUrl);
+        }
+    }, 1000);
+</script>
+
+</body>
+</html>
